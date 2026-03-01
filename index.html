@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page d'accueil</title>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-primary" style="height: 14vh; ">
+  <div class="container-fluid">
+    <a class="navbar-brand me-auto" style=" font-weight: bolder; color: rgb(255, 255, 255);" href="#">Smt-Présence</a>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+         <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Smart-Présence</h5>
+         <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-center flex-grow-1 pe-3 ">
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2 " style=" color: rgb(0, 0, 0); border-bottom: 1px rgb(255, 255, 255) solid; font-weight: bolder; font-size: large;" aria-current="page" href="/index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2 " style=" color: rgb(0, 0, 0); border-bottom: 1px rgb(255, 255, 255) solid; font-weight: bolder; font-size: large;" href="/inscription.html">S'inscrirer</a>
+          </li>      
+          <li class="nav-item">
+          <a class="nav-link mx-lg-2 " style=" color: rgb(0, 0, 0); border-bottom: 1px rgb(255, 255, 255) solid; font-weight: bolder; font-size: large; " href="/connexion.html">Se connecter</a>
+          </li>        
+        </ul>
+        </div>
+    </div>
+         <a class="login-button " style="background-color: rgb(250, 114, 35); font-weight: bolder;" href="/connexion.html">Présence</a> 
+         <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+         <span class="navbar-toggler-icon"></span>
+         </button>
+  </div>
+</nav> 
+
+   
+ <!--  <nav class="navbar navbar-expand-lg navbar-dark bg-primary" style="height: 14vh;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" style="font-size: x-large; font-weight: bolder;">Smart-Présence</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto ">
+        <li class="nav-item">
+          <a class="nav-link" href="/index.html">Accueil</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Présence </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link "  href="/inscription.html">S'inscrire</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="/connexion.html">Se connecter</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav> -->
+
+<div class="container-fluid p-0" >
+  <div class="row">
+      <div class="col-md-12" style="background-image: url(/fichiers/pic_bg.jpg); background-size: cover; background-position: center; height: 100vh;">
+        <div class="d-flex justify-content-center align-items-center h-100" >
+            <div class="contenu_img  text-center  text-white ">
+                <h1>Reconnaissance Faciale pour Présence</h1>
+                <p>Une solution innovante pour gérer les présences</p>
+            </div>
+        </div>
+
+      </div>
+  </div>
+  
+  <div class="container" style=" text-align: center; justify-content: center; margin-top: 10vh; " >
+    <h3>
+      Connaître <a class="navbar-brand" href="#" style="font-size: x-large; font-weight: bolder;">Smart-Présence</a>
+    </h3>
+  </div><br><br><br>
+
+  <!-- Fonction et avantage -->
+ <section id="about" class="about_section_padding">
+     <div class="container">
+      <div class="row">
+          <div class="col-lg-6 col-md-12 col-12">
+               <div class="about_img">
+                    <img src="/fichiers/pic_fonctionnalité.jpg" alt="une image des fonctions" class="img-fluid">
+               </div>
+          </div>
+          <div class="col-lg-6 col-md-12 col-12 ps-lg-5 ">
+             <div class="about_text">
+                  <h4>Fonctionnalités</h4>
+                  <p>Notre système de reconnaissance faciale permet d'enregistrer les présences de manière simple et efficace.</p>
+                    <h4>Avantages</h4>
+                    <p>Smart-Présence, est un système sécurisé qui vous permet de gérer et de marquer votre présence à temps réel, sans stress.</p>
+                  
+                    <div class="card" style="border: none;">
+    <h4>Commencer</h4>
+    <p>Créer un compte ou se connecter pour accéder à l'application</p>
+      <div class="body-card">
+         <a href= "/connexion.html " class= "btn btn-primary">Se connecter</a>
+         <a href= "/inscription.html" class= "btn btn-secondary">S'inscrire</a>
+      </div>
+</div>
+
+             </div>
+          </div>
+      </div>
+
+     </div>
+ </section>
+
+    
+    
+  
+
+
+
+<!--footer
+
+    <footer  class="container my-2 bg-primary">
+  <div class="row align-items-end">
+    <div class="col">
+    Savoir tout sur Smart-Présence
+    <a class="nav-link" href="#" >A propos de Smart-Présence</a>
+    </div>
+    <div class="col">
+      Liens accès rapide
+      <a class="nav-link" href="#" > Accueil</a>
+      <a class="nav-link" href="#" > A propos</a>
+    </div>
+    <div class="col">
+      Contacts
+      <p>
+        Email: fagbohoundidier90@gmail.com
+        Téléphone: +229 0157307207
+      </p>
+    </div>
+  </div>
+  <div class="row" style="border-top: 2px black solid;">
+    <p></p>
+  </div>
+</footer>
+-->
+
+<footer class="bg-primary p-2 text-center" style="margin-top: 8vh; ">
+    <div class="container">
+       <p class="text-white" style=" margin-top: 10px;"> &copy; Smart-Présence 2026 | projet de Didier. Tout droit reservé</p>
+    </div>
+</footer>
+  
+
+
+<script src="/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js" ></script>
+</body>
+</html>

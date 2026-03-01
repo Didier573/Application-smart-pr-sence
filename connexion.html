@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page de connection de l'admin</title>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+
+    <style>
+        .login-button {
+    
+    color: #fff;
+    font-size: 14px;
+    padding: 6px 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    
+}
+.navbar-toggler {
+   border: none;
+   font-size: 1.25rem;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-weight: 300;
+   
+}
+.navbar-toggler:focus, .btn-close:focus {
+   box-shadow: none;
+   outline: none;
+}
+    </style>
+</head>
+<body>
+    
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-primary" style="height: 14vh; ">
+  <div class="container-fluid">
+    <a class="navbar-brand me-auto" style=" font-weight: bolder; color: rgb(255, 255, 255);" href="#">Smt-Présence</a>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+         <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Smart-Présence</h5>
+         <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-center flex-grow-1 pe-3 ">
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2 " style=" color: rgb(0, 0, 0); border-bottom: 1px rgb(255, 255, 255) solid; font-weight: bolder; font-size: large;" aria-current="page" href="/index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2 " style=" color: rgb(0, 0, 0); border-bottom: 1px rgb(255, 255, 255) solid; font-weight: bolder; font-size: large;" href="/inscription.html">S'inscrirer</a>
+          </li>      
+          <li class="nav-item">
+          <a class="nav-link mx-lg-2 " style=" color: rgb(0, 0, 0); border-bottom: 1px rgb(255, 255, 255) solid; font-weight: bolder; font-size: large; " href="/connexion.html">Se connecter</a>
+          </li>        
+        </ul>
+        </div>
+    </div>
+         <a class="login-button " style="background-color: rgb(250, 114, 35); font-weight: bolder;" href="/connexion.html">Présence</a> 
+         <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+         <span class="navbar-toggler-icon"></span>
+         </button>
+  </div>
+</nav> 
+
+
+
+<section class= "d-flex align-items-center justify-content-center vh-100 " style="margin-top: 12vh;">
+
+
+<div class= "container ">
+    <div class= "row justify-content-center ">
+        <div class= "col-md-5">
+
+
+            <div class= "card shadow-lg border-0 rounded-4" style= "background-color : rgba(255, 255, 255, 0.95) ; ">
+                <div class= "card-body p-4">
+
+
+                    <div class= "text-center mb-4">
+                        <h3 class= "fw-bold text-dark">
+                            <i class= "bi bi-person-badge-fill me-2"></i> S'identifier
+                        </h3>
+                        <p class= "text-muted">Système de Présence</p>
+                    </div>
+<form action= "dashboard.html" method= "POST">
+
+
+                        <div class= "mb-3">
+                            <label class= "form-label">Adresse Email</label>
+                            <input type= "email " class= "form-control rounded-3" placeholder="Entrez votre email" required>
+                        </div>
+
+
+                        <div class= "mb-3 ">
+                            <label class= "form-label">Mot de passe</label>
+                            <input type="password" class= "form-control rounded-3 " placeholder= "Entrez votre mot de passe" required>
+                        </div>
+
+
+                        <div class= "d-grid ">
+                            <button type= "submit " class= "btn btn-primary btn-lg rounded-3 " >
+                                 <a href="/p_utilisateur.html" style="text-decoration: none; color: #fff;">Se connecter</a> 
+                            </button>
+                        </div>
+
+
+                    </form>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</div>
+
+</section>
+
+
+
+<footer class="bg-primary p-2 text-center" >
+    <div class="container">
+       <p class="text-white" style=" margin-top: 10px;"> &copy; Smart-Présence 2026 | projet de Didier. Tout droit reservé</p>
+    </div>
+</footer>
+    
+
+<script src="/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js" ></script>
+
+</body>
+
+
+</html>

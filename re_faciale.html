@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page de reconnaissance faciale</title>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+</head>
+<body>
+    <section style= "background : linear-gradient(135deg, #4b6cb7, #182848) ; ">
+
+
+<div class= "container my-5 text-white">
+    <div class= "row justify-content-center">
+        <div class= "col-md-6">
+            <div class= "card shadow-lg rounded-4 p-4 " style= "background-color : rgba(255,255,255,0.95) ; ">
+
+                <div class= "text-center mb-4 ">
+                    <h3 class= "fw-bold text-dark ">
+                        <i class= "bi bi-camera-video-fill me-2 "></i>Scanner Visage
+                    </h3>
+                    <p class= "text-muted ">Appuyez sur « Scanner » pour marquer votre présence</p>
+                </div>
+
+                <div class= "text-center mb-3 ">
+                    <video id= "webcam" width= "100%" height= "300" autoplay style="border-radius : 12px; border :1px solid #ccc ;"></video>
+                </div>
+
+                <div class= "d-grid mb-2 ">
+                    <button id= "scanBtn" class= "btn btn-primary btn-lg rounded-3">Scanner</button>
+                </div>
+
+                <div id= "message" class= "text-center fw-bold mt-2"></div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+</section>
+
+
+<script>
+    const video = document.getElementById('webcam') ;
+    const message = document.getElementById('message') ;
+
+
+    navigator.mediaDevices.getUserMedia({ video : true })
+        .then(stream => {
+            video.srcObject = stream ;
+        })
+        .catch(err => {
+            console.error(" Erreur webcam :" , err) ;
+            message.textContent = "Impossible d'accéder à la webcam." ;
+            message.classList.add('text-danger') ;
+        }) ;
+
+
+    Document.getElementById('scanBtn').addEventListener('click', () => {
+        Message.textContent = "Présence enregistrée avec succès ! ✅ " ;
+        Message.classList.remove('text-danger') ;
+        Message.classList.add('text-success') ;
+    }) ;
+</script>
+
+
+
+
+
+
+
+<script src= "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js "></script>
+
+</body>
+</html>

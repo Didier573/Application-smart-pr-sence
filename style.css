@@ -1,0 +1,45 @@
+
+.login-button {
+    
+    color: #fff;
+    font-size: 14px;
+    padding: 6px 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    
+}
+.navbar-toggler {
+   border: none;
+   font-size: 1.25rem;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-weight: 300;
+   
+}
+.navbar-toggler:focus, .btn-close:focus {
+   box-shadow: none;
+   outline: none;
+}
+
+
+
+
+.contenu_img {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 40px 0px;
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
